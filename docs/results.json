@@ -1,48 +1,12 @@
 [
   {
-    "title": "Systemutvecklare Oracle p\u00e5 Experis \u2013 Stockholms kommun",
-    "link": "https://se.linkedin.com/jobs/view/systemutvecklare-oracle-at-experis-4471735469",
-    "snippet": "Goda erfarenheter fr\u00e5n Oracle Forms och WebLogic Server. Erfarenhet av testautomatisering och verktyg som Azure DevOps/Git hub, JIRA, TM4J eller motsvarande ...",
-    "query": "site:linkedin.com/jobs \"oracle forms\" sweden",
-    "date": "",
-    "normalized_link": "https://linkedin.com/jobs/view/systemutvecklare-oracle-at-experis-4471735469",
-    "is_new": true
-  },
-  {
-    "title": "Oracle Developer",
-    "link": "https://veritaz.se/sv/jobb/oracle-developer-757",
-    "snippet": "Oracle Developer J\u00f6nk\u00f6ping, Sweden. Software Engineering opportunity with Veritaz ... Oracle Forms and Reports is considered advantageous. Work Logistics ...",
-    "query": "\"oracle forms\" consultant sweden",
-    "date": "",
-    "normalized_link": "https://veritaz.se/sv/jobb/oracle-developer-757",
-    "is_new": true
-  },
-  {
-    "title": "Backend Utvecklare PL/SQL p\u00e5 ATG - AB Trav och Galopp",
-    "link": "https://se.linkedin.com/jobs/view/backend-utvecklare-pl-sql-at-ab-trav-och-galopp-4491502241",
-    "snippet": "God f\u00f6rm\u00e5ga att samarbeta och kommunicera i ett team. Meriterande: Erfarenhet av Oracle APEX; Erfarenhet av backendutveckling i Java eller ...",
-    "query": "site:linkedin.com/jobs \"oracle apex\" sweden",
-    "date": "f\u00f6r 7 dagar sedan",
-    "normalized_link": "https://linkedin.com/jobs/view/backend-utvecklare-pl-sql-at-ab-trav-och-galopp-4491502241",
-    "is_new": true
-  },
-  {
-    "title": "Senior Database Developer Oracle PL/SQL - 20823",
-    "link": "https://emprego.com/jobs/senior-database-developer-oracle-plsql-20823-9ea7456a-6e73-4e48-88bb-00dcc138bca3",
-    "snippet": "Senior Oracle PL/SQL-utvecklare s\u00f6kes f\u00f6r ett l\u00e5ngsiktigt konsultuppdrag inom IT-sektorn. Apply for free.",
-    "query": "\"pl/sql\" konsult sverige",
-    "date": "15 nov. 2026",
-    "normalized_link": "https://emprego.com/jobs/senior-database-developer-oracle-plsql-20823-9ea7456a-6e73-4e48-88bb-00dcc138bca3",
-    "is_new": true
-  },
-  {
     "title": "Experienced Oracle database developer at Novo Nordisk ...",
     "link": "https://dk.linkedin.com/jobs/view/experienced-oracle-database-developer-at-novo-nordisk-engineering-at-nne-4489980186?refId=xIgCfpIFtxWJ%2FH7L6T39WA%3D%3D&trackingId=J2MgKE794gQhp%2FqsTto%2FSg%3D%3D",
     "snippet": "5+ years of experience with Oracle Database, Oracle SQL and PL/SQL, Oracle Forms/Reports; Experience with AI-assisted software development; You speak and ...",
     "query": "site:linkedin.com/jobs \"oracle forms\" danmark",
     "date": "",
     "normalized_link": "https://linkedin.com/jobs/view/experienced-oracle-database-developer-at-novo-nordisk-engineering-at-nne-4489980186",
-    "is_new": false
+    "is_new": true
   },
   {
     "title": "Senior Software Architect hos KMD",
@@ -51,25 +15,61 @@
     "query": "site:linkedin.com/jobs \"oracle forms\" danmark",
     "date": "",
     "normalized_link": "https://linkedin.com/jobs/view/senior-software-architect-at-kmd-4475511283",
-    "is_new": false
+    "is_new": true
   },
   {
-    "title": "Let's find your dream job!",
-    "link": "https://jobsinmalmo.com/jobs/oracle",
+    "title": "Senior Oracle E-Business Suite (EBS) Consultant | Remote ...",
+    "link": "https://www.linkedin.com/jobs/view/senior-oracle-e-business-suite-ebs-consultant-remote-europe-at-krimda-4470090478",
+    "snippet": "Oracle Forms & Reports. Oracle Middleware. Cloning & Patching. EBS ... Copenhagen, Capital Region of Denmark, Denmark 1 month ago. Finance ...",
+    "query": "site:linkedin.com/jobs \"oracle forms\" denmark",
+    "date": "",
+    "normalized_link": "https://linkedin.com/jobs/view/senior-oracle-e-business-suite-ebs-consultant-remote-europe-at-krimda-4470090478",
+    "is_new": true
+  },
+  {
+    "title": "Oracle Developer - 19587",
+    "link": "https://veritaz.se/sv/jobb/oracle-developer-19587-489",
+    "snippet": "We are seeking an Oracle Developer for a consulting assignment. The role focuses on database development and the maintenance or development of Oracle Forms- ...",
+    "query": "\"oracle forms\" f\u00f6retag sverige",
+    "date": "",
+    "normalized_link": "https://veritaz.se/sv/jobb/oracle-developer-19587-489",
+    "is_new": true
+  },
+  {
+    "title": "Systemutvecklare Oracle i G\u00e4vle | Professional Galaxy AB",
+    "link": "https://sakerhetsvarlden.se/systemutvecklare-oracle-i-gavle-professional-galaxy-ab/",
+    "snippet": "Konsultuppdrag i G\u00e4vle f\u00f6r senior Systemutvecklare Oracle (Forms, PL/SQL, APEX). S\u00e4kerhetsklassad niv\u00e5 2. N\u00e4ra Lantm\u00e4teriet/Skatteverket.",
+    "query": "\"oracle forms\" f\u00f6retag sverige",
+    "date": "24 jan. 2026",
+    "normalized_link": "https://sakerhetsvarlden.se/systemutvecklare-oracle-i-gavle-professional-galaxy-ab",
+    "is_new": true
+  },
+  {
+    "title": "Oracle-utvecklare fr\u00e5n Right People Group",
+    "link": "https://rightpeoplegroup.com/sv/expertise/oracle-utvecklare",
+    "snippet": "... Oracle Forms. En erfaren utvecklare kan skapa skr\u00e4ddarsydda l\u00f6sningar, anpassa standardapplikationer och utveckla integrationer. Bemanning av en Oracle ...",
+    "query": "\"oracle forms\" f\u00f6retag sverige",
+    "date": "",
+    "normalized_link": "https://rightpeoplegroup.com/sv/expertise/oracle-utvecklare",
+    "is_new": true
+  },
+  {
+    "title": "Senior systemutvecklare Oracle till myndighetsuppdrag i ...",
+    "link": "https://www.talangbron.se/no/jobb/senior-systemutvecklare-oracle-till-myndighetsuppdrag-i-jonkoping",
+    "snippet": "Du blir en del av ett utvecklingsteam som f\u00f6rvaltar och vidareutvecklar en kombination av Java och Oracle Forms and Reports-system. Teamet ...",
+    "query": "\"oracle forms\" f\u00f6retag sverige",
+    "date": "6 okt. 2026",
+    "normalized_link": "https://talangbron.se/no/jobb/senior-systemutvecklare-oracle-till-myndighetsuppdrag-i-jonkoping",
+    "is_new": true
+  },
+  {
+    "title": "Jobs in Malm\u00f6- Sweden - for English Speaking Professionals",
+    "link": "http://www.jobsinmalmo.com/jobs/oracle",
     "snippet": "Sweden - Malmoe. 7 hours ago. Oracle Forms &amp; Reports Developer - Malmo. About the RoleAs a Senior Oracle PL/SQL Developer, you will play a pivotal ...",
     "query": "\"oracle forms\" consultant sweden",
     "date": "",
     "normalized_link": "https://jobsinmalmo.com/jobs/oracle",
-    "is_new": false
-  },
-  {
-    "title": "Oracle APEX-konsulent hos emagine \u2014 K\u00f8benhavn",
-    "link": "https://dk.linkedin.com/jobs/view/oracle-apex-konsulent-at-emagine-4473718696",
-    "snippet": "Vi s\u00f8ger en erfaren Oracle APEX-konsulent til udvikling og videreudvikling af forretningsapplikationer baseret p\u00e5 Oracle-platformen.",
-    "query": "site:linkedin.com/jobs \"oracle apex\" danmark",
-    "date": "",
-    "normalized_link": "https://linkedin.com/jobs/view/oracle-apex-konsulent-at-emagine-4473718696",
-    "is_new": false
+    "is_new": true
   },
   {
     "title": "AI-Assisted Migration of Legacy PL/SQL to Cloud-Native ...",
@@ -78,15 +78,78 @@
     "query": "site:linkedin.com/jobs \"pl/sql\" sweden",
     "date": "31 okt. 2026",
     "normalized_link": "https://linkedin.com/jobs/view/master-thesis-%E2%80%93-ai-assisted-migration-of-legacy-pl-sql-to-cloud-native-architectures-%E2%80%93-ikea-of-sweden-at-ikea-4483547022",
-    "is_new": false
+    "is_new": true
   },
   {
-    "title": "Senior Oracle PL/SQL Developer - NXT Interim AB - RecMan",
-    "link": "https://nxtinterim.recman.io/job/315623",
-    "snippet": "Senior Oracle PL/SQL Developer ... Sverige, Stockholms l\u00e4n, Stockholm ... NXT Interim och NXT Rekrytering \u00e4r ett nischat, innovativt f\u00f6retag som \u00e4r verksamma inom ...",
+    "title": "Software Engineer hos Amdocs \u2014 K\u00f8benhavn og omegn",
+    "link": "https://dk.linkedin.com/jobs/view/software-engineer-at-amdocs-4472313136",
+    "snippet": "You will design and maintain database objects, stored procedures, and complex queries using Oracle SQL and PL/SQL. You will develop and ...",
+    "query": "site:linkedin.com/jobs \"pl/sql\" denmark",
+    "date": "23 okt. 2026",
+    "normalized_link": "https://linkedin.com/jobs/view/software-engineer-at-amdocs-4472313136",
+    "is_new": true
+  },
+  {
+    "title": "Michael Oscarsson Datakonsult",
+    "link": "http://www.modk.se/",
+    "snippet": "Konsult inom IT sedan 1984 ... Java, Scala, Perl, Ruby, Groovy, Python, Shellscript, C, C++, HTML, CSS, PL/SQL, Pascal, Basic, Cobol, Fortran, Mimer PG.",
     "query": "\"pl/sql\" konsult sverige",
     "date": "",
-    "normalized_link": "https://nxtinterim.recman.io/job/315623",
-    "is_new": false
+    "normalized_link": "https://modk.se/",
+    "is_new": true
+  },
+  {
+    "title": "Marcus Johansson - Systemutvecklare och arkitekt",
+    "link": "https://anlita.kvadrat.se/marcus-johansson",
+    "snippet": "PL/SQL; Backendutveckling; Fullstackutveckling; Maintenix. CGI. okt. 2015 \u2013 nov ... Anst\u00e4lld som konsult inom mjukvaruutveckling. Databashantering ...",
+    "query": "\"pl/sql\" konsult sverige",
+    "date": "",
+    "normalized_link": "https://anlita.kvadrat.se/marcus-johansson",
+    "is_new": true
+  },
+  {
+    "title": "Niklas Grytting",
+    "link": "http://tsksolutions.se/consultants_ngg.htm",
+    "snippet": "Niklas har arbetat med Oracle sedan 2000 (Oracle 7 - 11) och \u00e4r specialiserad inom utveckling med PL/SQL. Design, migration, performance tuning, ...",
+    "query": "\"pl/sql\" konsult sverige",
+    "date": "",
+    "normalized_link": "https://tsksolutions.se/consultants_ngg.htm",
+    "is_new": true
+  },
+  {
+    "title": "Projects and experience | Thomas V. S. Gyldborg - teracle.dk",
+    "link": "https://teracle.dk/projects.php?lang=en",
+    "snippet": "Database-/BI-konsulent. Maintenance and development of EASY-A in Oracle Database and PL/SQL, with minor Oracle Forms changes and regular discussions with STIL.",
+    "query": "\"pl/sql\" konsulent danmark",
+    "date": "",
+    "normalized_link": "https://teracle.dk/projects.php?lang=en",
+    "is_new": true
+  },
+  {
+    "title": "Senior Database Migration Engineer \u2013 Oracle to PostgreSQL & ...",
+    "link": "https://freelancit.dk/accuro/senior-database-migration-engineer--oracle-to-postgresql--odi-to-adf--6-months-in-copenhagenhybrid",
+    "snippet": "Advanced skills in Oracle PL/SQL and PostgreSQL ... Vi s\u00f8ger profiler fra Danmark ... Vi samler \u00e5bne freelance og konsulent IT jobs fra Danmarks ...",
+    "query": "\"pl/sql\" konsulent danmark",
+    "date": "",
+    "normalized_link": "https://freelancit.dk/accuro/senior-database-migration-engineer--oracle-to-postgresql--odi-to-adf--6-months-in-copenhagenhybrid",
+    "is_new": true
+  },
+  {
+    "title": "Milan Olsen - Data & Database Architect | AI Engineering",
+    "link": "https://dk.linkedin.com/in/milanolsen",
+    "snippet": "... PL/SQL, Pro*C, and various integration technologies. Involved in both backend development and system optimization. IT Specialist. IBM Danmark A/S ... consultant ...",
+    "query": "\"pl/sql\" konsulent danmark",
+    "date": "",
+    "normalized_link": "https://linkedin.com/in/milanolsen",
+    "is_new": true
+  },
+  {
+    "title": "Oracle APEX-konsulent \u2022 emagine Portal",
+    "link": "https://portal.emagine.org/jobs/180695/oracle-apex-konsulent?utm_source=allakonsultuppdrag",
+    "snippet": "St\u00e6rke kompetencer inden for Oracle Database, SQL og PL/SQL. Udvikling af responsive og brugervenlige APEX-applikationer. Design af datamodeller, workflows ...",
+    "query": "\"pl/sql\" konsulent danmark",
+    "date": "",
+    "normalized_link": "https://portal.emagine.org/jobs/180695/oracle-apex-konsulent",
+    "is_new": true
   }
 ]
